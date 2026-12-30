@@ -2,7 +2,7 @@
 
 **Last updated:** 30 December 2026
 
-Sixer Arena ("the game") is a cricket game published by **[DEVELOPER NAME]** ("we"). This policy explains what information the game uses and why.
+Sixer Arena ("the game") is a cricket game published by **Haris Rafiq** ("we"). This policy explains what information the game uses and why.
 
 ## Information we collect
 
@@ -35,7 +35,7 @@ We keep account and leaderboard data until you delete your account.
 
 **In the game:** open your profile and choose **Delete my account and data**.
 
-**Without the game:** email **[CONTACT EMAIL]** from your signed-in Google address with the subject "Delete my Sixer Arena account". We will delete your account and leaderboard data within 30 days.
+**Without the game:** email **harisshort1@gmail.com** from your signed-in Google address with the subject "Delete my Sixer Arena account". We will delete your account and leaderboard data within 30 days.
 
 Data saved only on your device is removed when you clear the app's data or uninstall the game.
 
