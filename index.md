@@ -57,5 +57,5 @@ We may update this policy. The new version will appear on this page with a new d
 
 ## Contact
 
-**[DEVELOPER NAME]**
-Email: **[CONTACT EMAIL]**
+**Haris Rafiq**
+Email: **harisshort1@gmail.com**
